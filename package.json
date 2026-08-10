@@ -1,0 +1,33 @@
+{
+  "name": "rag-chatbot",
+  "version": "1.0.0",
+  "description": "RAG chatbot backend with LangGraph, Pinecone, Groq, and local HuggingFace embeddings",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": ["rag", "chatbot", "langchain", "langgraph", "pinecone", "groq"],
+  "license": "MIT",
+  "dependencies": {
+    "@huggingface/transformers": "^3.4.0",
+    "@langchain/core": "^0.3.0",
+    "@langchain/groq": "^0.2.0",
+    "@langchain/langgraph": "^0.2.0",
+    "@langchain/pinecone": "^0.1.0",
+    "@langchain/textsplitters": "^0.1.0",
+    "@pinecone-database/pinecone": "^4.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.0",
+    "express": "^4.21.0",
+    "mammoth": "^1.8.0",
+    "multer": "^1.4.5-lts.1",
+    "pdf-parse": "^1.1.1",
+    "uuid": "^10.0.0",
+    "zod": "^3.23.0"
+  }
+}
